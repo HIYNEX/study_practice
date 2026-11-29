@@ -21,6 +21,19 @@ header{
     gap: 10px;
 }
 
+.goal_for_year{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.goal_input{
+    display: flex;
+    opacity: 100%;
+    transition: 0.5s;
+}
+
 .nav{
     display: flex;
     justify-content: center;
@@ -67,4 +80,10 @@ header{
 
 img{
     height: 120px;
+}
+
+.hidden{
+    
+    opacity: 0%;
+    transition: 0.5s;
 }

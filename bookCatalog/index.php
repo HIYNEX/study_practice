@@ -5,14 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Домашняя библиотека</title>
     <link rel="stylesheet" href="styles\style_index.css">
+    <script src="js/scripts.js" defer></script>
 </head>
 <body>
     <header>
         <h2>Архив старообрядцев</h2>
 
-        <div>
-            <p id="goal"></p>
-            <button>Изменить годовую цель</button>       
+        <div class="goal_for_year">
+            <?include "php/show_year_goal.php"?>
+            <button id="goal_btn">Изменить годовую цель</button>
+            <form action="php/change_year_goal.php" class="goal_input hidden" id="year_goal" method="POST">
+                <input type="text" placeholder="Введите цель на год" required disabled id="goal_input" name="year_goal">
+            </form>
+                  
         </div>
 
         <div class="nav">
