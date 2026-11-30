@@ -18,16 +18,15 @@ foreach($books as $book){
     <div class="book">
         <img src="<?=$book["book_cover"]?>">
         <p><?=round($percent,1)?>%</p>
-        <h3><?=$book["title"]?></h3>
+        <h3 id="book_title"><?=$book["title"]?></h3>
         <p><?=$book["author"]?></p>
-        <p><?=$book["genre"]?></p>
+        <p id="book_genre"><?=$book["genre"]?></p>
         <p><?=$book["status"]?></p>
         <p><?=$book["current_page"]?>/<?=$book["pages"]?></p>
         <form action="change_book_current_page.php" method="POST">
             <input type="hidden" value="<?=$book["id"]?>" name="book_id">
             <input type="submit" value="Изменить">
         </form>
-
     </div>
 <?}
 

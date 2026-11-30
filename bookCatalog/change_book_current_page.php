@@ -10,6 +10,7 @@
 </head>
 <body>
     <?include "php/get_book_info.php"?>
-          
+    <a href="index.php"><button>На главную</button></a>
+    
 </body>
 </html>

@@ -34,13 +34,18 @@ $pictureMoved = move_uploaded_file($_FILES['cover']['tmp_name'], $pictureDir);
 
 if($pictureMoved){
     require_once "../db/connection.php";
+    $genre_id = $conn -> prepare("SELECT id FROM genres WHERE genre = :genre");
+    $genre_id -> execute([
+        ":genre" => $genre
+    ]);
+    $id_genre = $genre_id -> fetchColumn();
 
     $add_book = $conn -> prepare("INSERT INTO books (book_cover, title, author, id_genre, pages) VALUES(:cover, :title, :author, :genre, :pages)");
     $add_book -> execute([
         ":cover" => $pictureDir,
         ":title" => $title,
         ":author" => $author,
-        ":genre" => $genre,
+        ":genre" => $id_genre,
         ":pages" =>$amount_of_pages
     ]);
 

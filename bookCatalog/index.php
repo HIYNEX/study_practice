@@ -22,11 +22,15 @@
 
         <div class="nav">
                 <a href="add_book_page.php"><button>Добавить книгу</button></a>
-                <div>
-                    <input type="text" placeholder="Поиск по названию...">
-                    <select name="" id="">
-                        <?include "php/get_genres.php"?>
-                    </select>            
+                <div class="wrap_search">
+                    <input type="text" placeholder="Поиск по названию..." id="search">
+                    <div class="wrap_genres">
+                        <p>Фильтр</p>
+                        <select name="" id="filter">
+                            <option value="all">Всё</option>
+                            <?include "php/get_genres.php"?>
+                        </select>            
+                    </div>
                 </div>
             </div>
     </header>
