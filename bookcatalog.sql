@@ -36,7 +36,7 @@ CREATE TABLE `books` (
   `status` enum('Хочу прочитать','Читаю','Прочитано') NOT NULL DEFAULT 'Хочу прочитать',
   `pages` int NOT NULL,
   `current_page` int NOT NULL DEFAULT '0'
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 --
 -- Дамп данных таблицы `books`
@@ -55,7 +55,7 @@ INSERT INTO `books` (`id`, `book_cover`, `title`, `author`, `id_genre`, `status`
 CREATE TABLE `genres` (
   `id` int NOT NULL,
   `genre` varchar(70) NOT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 --
 -- Дамп данных таблицы `genres`
@@ -75,7 +75,7 @@ INSERT INTO `genres` (`id`, `genre`) VALUES
 CREATE TABLE `year_goal` (
   `id` int NOT NULL,
   `goal` varchar(100) NOT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 --
 -- Дамп данных таблицы `year_goal`
