@@ -25,7 +25,7 @@ foreach($books as $book){
         <p><?=$book["current_page"]?>/<?=$book["pages"]?></p>
         <form action="change_book_current_page.php" method="POST">
             <input type="hidden" value="<?=$book["id"]?>" name="book_id">
-            <input type="submit" value="Изменить">
+            <input class="bth_rid" type="submit" value="Изменить">
         </form>
     </div>
 <?}

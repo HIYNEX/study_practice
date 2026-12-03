@@ -1,0 +1,126 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 390px;
+    width: 100vw;
+    height: 100%;
+    gap: 50px;
+    background-color: #F3EBE1 ;
+}
+.h{text-align: center;}
+.h2{
+    width: 100%;
+    min-width: 390px;
+    height: 100%;
+    gap: 20px;
+    background-color: #6B413A;
+    justify-items: center;
+    color:  #F3EBE1;
+}
+
+.wrap{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center ;
+    gap: 20px;
+}
+
+form{
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: #BF9481;
+    border-radius: 25px;
+}
+
+input{
+    height: 25px;
+    border-radius: 5px;
+    padding-left: 5px;
+    display: flex;
+    background-color:#e7ded2 ;
+    border: 2px solid  #6B413A;
+    border-radius: 50px;
+    padding-left: 5px;
+    transition: 0.5s;
+}
+
+input:hover{
+    height: 35px;
+    border-radius: 5px;
+    padding-left: 5px;
+    display: flex;
+    background-color:#faf1e5;
+    border: 2px solid  #6B413A;
+    border-radius: 50px;
+    padding-left: 5px;
+    transition: 0.5s;
+}
+
+
+
+.filePic{
+    text-align: center;
+    padding-top: 3px; 
+}
+
+input[type="file"]::file-selector-button{
+    display: none;
+}
+
+
+.select{
+    display: flex;
+    background-color:#e7ded2 ;
+    border: 2px solid  #6B413A;
+    width: 175px;
+    height: 25px;
+    border-radius: 50px;
+    transition: 0.5s;
+}
+
+.select:hover{
+    display: flex;
+    background-color:#faf1e5;
+    border: 2px solid  #6B413A;
+    width: 185px;
+    height: 35px;
+    border-radius: 50px;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.btn:hover{
+    cursor: pointer;
+}
+
+.add_book_page{
+    background-color: #BF9481;
+    color: rgb(0, 0, 0);
+    width: 195px;
+    height: 35px;
+    border-radius: 50px;
+    border: 2px solid  #6B413A;
+    transition: 0.5s;
+}
+
+.add_book_page:hover{
+    cursor: pointer;
+    background-color: #927162;
+    color: rgb(255, 254, 254);
+    width: 205px;
+    height: 45px;
+    border-radius: 50px;
+    border: 2px solid  #6B413A;
+    transition: 0.5s;
+}
+

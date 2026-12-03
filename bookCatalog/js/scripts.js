@@ -29,10 +29,10 @@ search.addEventListener("input", ()=>{
         const title = book.querySelector("#book_title");
         let clear_title = title.textContent.toLowerCase().replaceAll(" ", "");
         if(clear_title.includes(clear_search)){
-            book.classList.remove("hidden");
+            book.classList.remove("deleted");
         }
         else{
-            book.classList.add("hidden");
+            book.classList.add("deleted");
         }
 
     })
@@ -46,6 +46,6 @@ filter.addEventListener("change", ()=>{
         const genres = book.querySelector("#book_genre");
         genre = genres.textContent
         const matches = value_of_filter === "all" || genre === value_of_filter;
-        book.classList.toggle("hidden", !matches);
+        book.classList.toggle("deleted", !matches);
     });
 })

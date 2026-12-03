@@ -1,3 +1,6 @@
+<?php
+session_start();
+?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -11,22 +14,25 @@
     <header>
         <h2>Архив старообрядцев</h2>
 
-        <div class="goal_for_year">
+        <div class="goal goal_for_year">
             <?include "php/show_year_goal.php"?>
-            <button id="goal_btn">Изменить годовую цель</button>
-            <form action="php/change_year_goal.php" class="goal_input hidden" id="year_goal" method="POST">
-                <input type="text" placeholder="Введите цель на год" required disabled id="goal_input" name="year_goal">
-            </form>
+            <div class="bth-g">
+                <button class="bth-goal" id="goal_btn">Изменить годовую цель</button>
+                <form action="php/change_year_goal.php" class="goal_input hidden" id="year_goal" method="POST">
+                    <input class="goal_input_hidden" type="number" placeholder="Введите кол-во книг" required disabled id="goal_input" name="year_goal" maxlength="10" >
+                </form>
+            </div>
                   
         </div>
 
         <div class="nav">
-                <a href="add_book_page.php"><button>Добавить книгу</button></a>
-                <div class="wrap_search">
-                    <input type="text" placeholder="Поиск по названию..." id="search">
+            <?=$_SESSION["message"]?>
+                <a href="add_book_page.php"><button class="add_book_page">Добавить книгу</button></a>
+                <div class="filter_poick">
+                    <input type="text" class="poick" placeholder="Поиск по названию..." id="search">
                     <div class="wrap_genres">
                         <p>Фильтр</p>
-                        <select name="" id="filter">
+                        <select class="select" name="" id="filter">
                             <option value="all">Всё</option>
                             <?include "php/get_genres.php"?>
                         </select>            

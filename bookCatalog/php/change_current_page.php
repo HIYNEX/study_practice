@@ -7,12 +7,17 @@
     
     if(!isset($_POST["current_page"]) or empty($_POST["current_page"])){
         $_SESSION["message"] = ("Заполните поле!");
-        header("location:../addCarPage.php?stat=err");
+        header("location:../index.php?stat=err");
         exit();
     }
 
     $id = (int) $_POST["book_id"];
     $current_page = (int) $_POST["current_page"];
+    if($current_page < 0){
+        $_SESSION["message"] = ("Страница не может быть меньше нуля!");
+        header("location:../index.php?stat=err");
+        exit();
+    }
 
     require_once "../db/connection.php";
 

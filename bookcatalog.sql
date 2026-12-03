@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Хост: 127.0.0.1:3306
--- Время создания: Ноя 30 2026 г., 13:34
+-- Время создания: Дек 03 2026 г., 11:51
 -- Версия сервера: 10.3.22-MariaDB
 -- Версия PHP: 7.1.33
 
@@ -46,7 +46,7 @@ INSERT INTO `books` (`id`, `book_cover`, `title`, `author`, `id_genre`, `status`
 (2, '', '123', '123', 2, 'Прочитано', 100, 100),
 (3, '../media/book_cover/book_cover_6b07ee6224e322.47240685.jpg', '123', '123', 2, 'Читаю', 123, 100),
 (4, '../media/book_cover/book_cover_6b0d473932efe2.24770702.jpg', 'Преступление и наказание', 'Достоевкий', 4, 'Хочу прочитать', 592, 0),
-(5, '../media/book_cover/book_cover_6b0d4774903b75.92612902.jpg', 'Дъявол может плакать', 'CAPCOM', 3, 'Хочу прочитать', 521, 0);
+(5, '../media/book_cover/book_cover_6b0d4774903b75.92612902.jpg', 'Дъявол может плакать', 'CAPCOM', 3, 'Читаю', 521, 300);
 
 -- --------------------------------------------------------
 
@@ -76,7 +76,7 @@ INSERT INTO `genres` (`id`, `genre`) VALUES
 
 CREATE TABLE `year_goal` (
   `id` int(11) NOT NULL,
-  `goal` varchar(100) NOT NULL
+  `goal` varchar(10) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 --
@@ -84,7 +84,7 @@ CREATE TABLE `year_goal` (
 --
 
 INSERT INTO `year_goal` (`id`, `goal`) VALUES
-(1, 'Прочитать пару книг');
+(1, '12');
 
 --
 -- Индексы сохранённых таблиц
